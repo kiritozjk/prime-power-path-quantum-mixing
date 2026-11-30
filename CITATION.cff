@@ -11,3 +11,5 @@ authors:
     affiliation: Independent Researcher
 repository-code: "https://github.com/kiritozjk/prime-power-path-quantum-mixing"
 abstract: "Exact uniform average mixing on odd-prime-power-minus-one paths by random readout. AI research contributions by Astra/Codex and ChatGPT; not peer reviewed."
+doi: "10.5281/zenodo.24683245"
+url: "https://doi.org/10.5281/zenodo.24683245"
