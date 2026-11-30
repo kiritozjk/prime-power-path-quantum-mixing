@@ -1,0 +1,25 @@
+{
+  "title": "Exact uniform average mixing on paths with p^a-1 vertices",
+  "creators": [
+    {
+      "name": "Zhang, Jingkun",
+      "orcid": "0009-0002-5055-2527",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>Mathematical research note and reproducibility package on exact randomized average mixing for unweighted open paths with n=p^a-1 vertices, p an odd prime and a>=2. A character distribution respecting cyclotomic frequency relations, combined with positive Haar measure, yields a common finite readout law giving J/n. Includes a support upper bound n^2/4+1, existence of a smooth compactly supported positive-time density, and an explicit 17-time rational interval certificate for P8. This is not a complete path classification, instantaneous mixing, a general waiting-time bound or hardware validation. Prior-art screening is incomplete; not peer reviewed; no global priority certification.</p><p>Jingkun Zhang is the accountable human author. Astra/Codex contributed the candidate proof and rational interval certificate; ChatGPT contributed mathematical rederivation, support bound and smooth-density corollary, verification and manuscript preparation. Frozen files retain historical pre-authorization wording.</p><p>CC BY 4.0 applies to original scholarly text and figures, MIT to original Python code, only within rights held. Third-party material excluded. See LICENSE.md and LICENSE-MIT.txt.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "0.1",
+  "language": "eng",
+  "keywords": [
+    "continuous-time quantum walk",
+    "uniform average mixing",
+    "randomized readout",
+    "path graphs",
+    "cyclotomic fields",
+    "finite character groups",
+    "interval arithmetic"
+  ]
+}
