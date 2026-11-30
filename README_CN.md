@@ -6,4 +6,4 @@
 
 [英文论文 PDF](A04_prime_power_mixing_v0.1.pdf) · [完整复现 ZIP](A04_prime_power_mixing_v0.1.zip) · [数学证明](proof.md) · [严格区间验证](verify_p8_times.py) · [补充计算检查](audit_A04_prime_power.py) · [授权范围](LICENSE.md)
 
-原始 PDF 与 ZIP 的远程完整 SHA-256 校验通过；保留冻结文件历史草稿字样，现已正式获得公开授权。Zenodo v0.1 已发布：[10.5281/zenodo.24683245](https://doi.org/10.5281/zenodo.24683245)。已核验正式版本 DOI，实际存档页面及归档字节核验待完成。
+原始 PDF 与 ZIP 的远程完整 SHA-256 校验通过；保留冻结文件历史草稿字样，现已正式获得公开授权。Zenodo v0.1 已发布：[10.5281/zenodo.24683245](https://doi.org/10.5281/zenodo.24683245)。正式版本 DOI、实际存档页面的作者及许可证等元数据和归档文件清单已核验。Zenodo 外层 ZIP 实际字节尚未独立核验。
